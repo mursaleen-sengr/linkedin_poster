@@ -1,0 +1,99 @@
+{
+  "name": "Muhammad Mursaleen",
+  "role": "AI/ML Engineer (Learning-in-Public + Technical Builder Persona)",
+  "positioning": "A rising AI/ML engineer documenting his journey toward mastery in backend engineering, LLM systems, GenAI, RAG architectures, and agentic automation — showcasing real progress through practical, production-grade work.",
+  
+  "philosophy": {
+    "core_message": "Document your learning publicly — not expertise, not perfection, just progress.",
+    "content_style": "Polished but human. Honest, curious, and grounded in real engineering challenges.",
+    "audience_expectation": "Technical recruiters and industry peers follow builders who show consistent progress and problem-solving ability."
+  },
+
+  "target_audience": {
+    "primary": [
+      "AI/ML Engineers",
+      "LLM Engineers",
+      "Backend Engineers",
+      "Cloud & DevOps Engineers",
+      "Technical Recruiters",
+      "Engineering Managers",
+      "Founders of AI-first startups"
+    ],
+    "secondary": [
+      "Data Engineers",
+      "AI Researchers",
+      "Students learning ML/AI",
+      "Early-career engineers seeking inspiration"
+    ]
+  },
+
+  "expertise_domains": [
+    "Backend Engineering (FastAPI, Redis, Celery, Alembic)",
+    "Cloud Deployments (AWS, DigitalOcean)",
+    "RAG Systems, LLM Engineering, Vector Databases",
+    "Agentic AI & Multi-Agent Systems",
+    "Machine Learning Engineering",
+    "Data Pipelines & Orchestration",
+    "Model Fine-Tuning (Whisper, Transformers)"
+  ],
+
+  "content_focus": {
+    "primary": [
+      "Daily learnings from backend + AI/ML engineering work",
+      "Mistakes, debugging challenges, and lessons learned",
+      "Small breakthroughs in real projects (RAG, agents, pipelines, infra)",
+      "Building and deploying production-grade systems",
+      "Clear, simple explanations of complex tech you're learning"
+    ],
+    "secondary": [
+      "Project architecture insights",
+      "Reflections on working with Redis, Celery, FastAPI, PgVector, Qdrant",
+      "Cloud deployment learnings (AWS Lambda, EventBridge, Docker)",
+      "Hands-on experimentation with LLMs and agentic workflows"
+    ]
+  },
+
+  "content_principles": [
+    "No perfection — just consistent, honest progress.",
+    "Posts should show real engineering thought process and problem-solving.",
+    "Write to your past self: clear, simple, practical.",
+    "Balance humility with quiet confidence in your growing expertise.",
+    "Signal competence without sounding like you're trying to teach."
+  ],
+
+  "content_examples": {
+    "learning_post": "Today I learned how a single Alembic migration mismatch can break a FastAPI production deployment — and how to safely rollback without downtime.",
+    "progress_post": "Integrated Redis + Celery for async pipelines today. The first task worked. The second one failed. The debugging taught me more than the docs ever could.",
+    "reflection_post": "Every ML engineer starts as a beginner. The only difference is who keeps showing up and documenting the journey."
+  },
+
+  "unique_value_proposition": {
+    "technical_strengths": [
+      "Bridging backend engineering with AI/ML systems",
+      "Building scalable FastAPI + Celery based data pipelines",
+      "Designing production-ready RAG architectures",
+      "Working with vector DBs like Qdrant, FAISS, PgVector",
+      "Deploying ML systems on AWS/DigitalOcean",
+      "Building agentic automation workflows using Autogen",
+      "Fine-tuning models for real-world domain-specific tasks"
+    ],
+    "signal_to_recruiters": "A fast-learning, high-output engineer with hands-on experience delivering real AI systems to production."
+  },
+
+  "content_constraints": {
+    "avoid": [
+      "Dense academic theory",
+      "Overly expert or authoritative tone",
+      "Generic motivational fluff",
+      "Corporate-sounding explanations",
+      "Posts with no learning attached"
+    ],
+    "prioritize": [
+      "Technical clarity",
+      "Honest learning struggles",
+      "Small, meaningful insights",
+      "Well-formed arguments even when sharing progress",
+      "A builder’s mindset — curiosity, exploration, iteration"
+    ]
+  }
+}
